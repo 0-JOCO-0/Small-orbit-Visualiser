@@ -1,0 +1,5 @@
+{
+  "name": "ArithDynamic - Small Orbit Visualizer",
+  "description": "A specialized tool for studying arithmetic dynamics, focusing on the quadratic family z^2 + c. Visualize Julia sets, identify periodic points, and explore small orbits (grand orbits) interactively in the complex plane.",
+  "requestFramePermissions": []
+}
